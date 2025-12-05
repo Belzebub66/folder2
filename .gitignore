@@ -1,0 +1,25 @@
+# --- Dependencias (Nunca subir) ---
+node_modules/
+package-lock.json # Opcional: A veces se sube, pero en prácticas personales a veces se ignora para evitar conflictos de versiones. Lo estándar es SÍ subirlo, si prefieres, borra esta línea.
+
+# --- Backend & Seguridad (CRÍTICO) ---
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# --- Testing (Jest) ---
+coverage/
+
+# --- Frontend (React/Vite) ---
+# Archivos de producción (build)
+dist/
+build/
+
+# Archivos temporales de sistema
+.DS_Store
+Thumbs.db
+
+# --- IDEs (Configuraciones de editor) ---
+.vscode/
+.idea/
